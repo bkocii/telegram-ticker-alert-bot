@@ -1,0 +1,23 @@
+{
+  "check_interval_seconds": 10,
+  "rules": [
+    {
+      "id": "btc_crosses_above_81150",
+      "ticker": "BTCUSDT",
+      "condition": "crosses_above",
+      "level": 81150
+    },
+    {
+      "id": "eth_crosses_below_2333",
+      "ticker": "ETHUSDT",
+      "condition": "crosses_below",
+      "level": 2333
+    },
+    {
+      "id": "sol_crosses_below_95.15",
+      "ticker": "SOLUSDT",
+      "condition": "crosses_below",
+      "level": 95.15
+    }
+  ]
+}
